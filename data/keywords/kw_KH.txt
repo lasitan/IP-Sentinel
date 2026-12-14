@@ -1,3 +1,8 @@
+messenger
+claude
+laliga
+real madrid vs osasuna
+palace vs man utd
 arsenal vs bournemouth
 atlético vs valencia
 ufc
@@ -72,7 +77,6 @@ mama thai instant noodles
 deportivo vs barcelona
 sunderland vs spurs
 real madrid vs deportivo alavés standings
-laliga
 real madrid vs alavés
 real betis
 man utd vs brentford
@@ -94,7 +98,3 @@ man city vs napoli
 arsenal vs dortmund
 real madrid vs psv
 al-nassr vs al sadd
-tiktok
-galatasaray vs aston villa
-nvidia stock
-liverpool f.c. vs manchester united f.c. standings
