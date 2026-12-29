@@ -1,3 +1,6 @@
+jarman impey
+ukraine
+weather tomorrow
 cuba
 crystal palace f.c. vs arsenal f.c. standings
 arsenal
@@ -6,7 +9,6 @@ premier league
 man utd vs nottm forest
 al-nassr vs al wasl
 coventry vs chelsea
-weather tomorrow
 newcastle united f.c. vs man city standings
 hull vs liverpool
 spurs vs bournemouth
@@ -96,5 +98,3 @@ atlético madrid vs real betis standings
 atlético vs betis
 athletic bilbao vs real madrid standings
 spurs vs arsenal
-athletic vs real madrid
-manchester united f.c. vs coventry city fc standings
